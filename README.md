@@ -64,5 +64,5 @@ Before you start, you'll need:
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/yourusername/jenkins-terraform-project.git
+   git clone https://github.com/adolphasg/jenkins-terraform-aws
    cd jenkins-terraform-project
